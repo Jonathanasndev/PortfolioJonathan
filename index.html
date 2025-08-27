@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="Portfólio de Jonathan Santos, desenvolvedor web focado em projetos criativos, responsivos e funcionais.">
+  <meta name="author" content="Jonathan Santos">
+  <meta name="keywords" content="desenvolvedor web, portfolio, HTML, CSS, JavaScript, front-end, GitHub, projetos">
+  <title>Portfólio - JASNDev</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="container">
+      <div class="header-content">
+        <div class="toggle-container" aria-label="Alternar modo claro/escuro">
+          <input type="checkbox" id="toggle-darkmode" class="toggle-checkbox" />
+          <label for="toggle-darkmode" class="toggle-label">
+            <span class="toggle-ball"></span>
+          </label>
+        </div>
+        
+        <div class="perfil">
+          <img src="assets/minhafoto.jfif" alt="Foto de Jonathan Santos" class="foto-perfil" />
+        </div>
+        
+        <div class="descricao">
+          <h2>Seja muito bem-vindo ao meu portfólio!</h2>
+          <p>Meu nome é <strong>Jonathan Santos</strong>, sou um desenvolvedor web autodidata e este é o meu portfólio.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="nav-tabs">
+      <div class="nav-tab active" data-tab="sobre">Sobre Mim</div>
+      <div class="nav-tab" data-tab="habilidades">Habilidades</div>
+      <div class="nav-tab" data-tab="projetos">Projetos</div>
+      <div class="nav-tab" data-tab="aprendizados">Estudando</div>
+      <div class="nav-tab" data-tab="contato">Contato</div>
+    </div>
+
+    <section id="sobre" class="tab-content active">
+      <h2>Sobre Mim</h2>
+      <p>Sou <strong>Jonathan Santos</strong>, desenvolvedor web autodidata, apaixonado por transformar ideias em soluções digitais. Estou em constante aprendizado, estudando para me tornar full stack. Acredito que código é uma ponte entre criatividade e impacto real.</p>
+      <p>Além do desenvolvimento web, tenho interesse por UX/UI design, acessibilidade digital e performance de aplicações. Busco sempre criar experiências que sejam não apenas funcionais, mas também agradáveis e intuitivas para os usuários.</p>
+    </section>
+
+    <section id="habilidades" class="tab-content">
+      <h2>Habilidades</h2>
+      <ul class="lista-habilidades">
+        <li><i class="fab fa-html5"></i> HTML5</li>
+        <li><i class="fab fa-css3-alt"></i> CSS3</li>
+        <li><i class="fab fa-js"></i> JavaScript</li>
+        <li><i class="fab fa-git"></i> Git</li>
+        <li><i class="fab fa-github"></i> GitHub</li>
+        <li>Design Responsivo</li>
+        <li>UI/UX Design</li>
+      </ul>
+    </section>
+
+    <section id="projetos" class="tab-content">
+      <h2>Projetos</h2>
+      <div class="projetos-grid">
+        <div class="projeto-card" data-aos="fade-up">
+          <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Miniatura do Portfólio" class="thumb-projeto" />
+          <div class="projeto-content">
+            <h3>Portfólio Pessoal</h3>
+            <p>Site responsivo feito com HTML, CSS e JavaScript, com dark mode e deploy no GitHub Pages.</p>
+            <div class="botoes">
+              <a href="https://jonathanasndev.github.io/portfolio/" target="_blank">Ver Projeto</a>
+              <a href="https://github.com/jonathanasndev/portfolio" target="_blank">Código Fonte</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="projeto-card" data-aos="fade-up" data-aos-delay="100">
+          <img src="assets/minifofo.png" alt="Miniatura do contador de tempo de namoro" class="thumb-projeto" />
+          <div class="projeto-content">
+            <h3>Contador de Tempo</h3>
+            <p>Contador de tempo de relacionamento, com música embed do Spotify feito em HTML, CSS e JS.</p>
+            <div class="botoes">
+              <a href="https://jonathanasndev.github.io/fofinho/" target="_blank">Ver Projeto</a>
+              <a href="https://github.com/jonathanasndev/fofinho" target="_blank">Código Fonte</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="projeto-card" data-aos="fade-up" data-aos-delay="200">
+          <img src="https://images.unsplash.com/photo-1550439062-609e1531270e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="To-Do App" class="thumb-projeto" />
+          <div class="projeto-content">
+            <h3>To-Do App</h3>
+            <p>Aplicativo de lista de tarefas com funcionalidades de adicionar, remover e marcar como concluído.</p>
+            <div class="botoes">
+              <a href="#" target="_blank">Ver Projeto</a>
+              <a href="#" target="_blank">Código Fonte</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="aprendizados" class="tab-content">
+      <h2>Estudando agora</h2>
+      <ul class="lista-aprendizados">
+        <li><i class="fab fa-react"></i> React.js</li>
+        <li><i class="fab fa-node-js"></i> Node.js e Express</li>
+        <li><i class="fas fa-database"></i> Banco de Dados (SQL e NoSQL)</li>
+        <li><i class="fas fa-vial"></i> Testes Automatizados</li>
+        <li><i class="fas fa-server"></i> MongoDB</li>
+        <li><i class="fab fa-python"></i> Python</li>
+        <li><i class="fas fa-mobile-alt"></i> React Native</li>
+      </ul>
+    </section>
+
+    <section id="contato" class="tab-content">
+      <h2>Entre em Contato</h2>
+      <form id="contact-form">
+        <div class="form-group">
+          <label for="name">Nome</label>
+          <input type="text" id="name" placeholder="Seu nome completo" required>
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" placeholder="seu@email.com" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Mensagem</label>
+          <textarea id="message" rows="5" placeholder="Sua mensagem..." required></textarea>
+        </div>
+        <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+      </form>
+    </section>
+  </main>
+
+  <a href="https://wa.me/5531996871755" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+<footer>
+    <div class="container">
+        <h2>Me siga nas redes sociais!</h2>
+        <ul>
+        <li><a href="https://www.linkedin.com/in/jonathanasnascimento/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a></li>
+        <li><a href="https://github.com/jonathanasndev" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a></li>
+        <li><a href="https://www.instagram.com/ojonathansantoss/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a></li>
+        </ul>
+        <p>© 2025 Jonathan Santos - Todos os direitos reservados</p>
+    </div>
+</footer>
+
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
